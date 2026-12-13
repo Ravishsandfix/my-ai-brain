@@ -26,6 +26,14 @@ input{flex:1;min-width:0;padding:13px;border:1px solid #ccc;border-radius:10px;f
 #sendBtn:disabled{opacity:.5}
 </style>
 </head>
+<link rel="manifest" href="./manifest.json">
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./pwabuilder-sw.js");
+  });
+}
+  </script>
 <body>
 
 <section id="welcome">
