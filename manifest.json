@@ -1,13 +1,22 @@
+
 {
-  "background_color": "#252aa0",
+  "background_color": "#172554",
   "dir": "ltr",
   "display": "standalone",
-  "name": "My Ai Brain",
+  "name": "My AI Brain",
   "orientation": "any",
-  "scope": "/",
-  "short_name": "My Ai Brain",
-  "start_url": "/",
-  "theme_color": "#88bbdb",
+  "scope": "/my-ai-brain/",
+  "short_name": "My AI Brain",
+  "start_url": "/my-ai-brain/",
+  "theme_color": "#172554",
   "description": "My AI Brain - Your Personal AI Assistant, developed by Ravish.",
-  "id": "my-ai-brain"
+  "id": "my-ai-brain",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
