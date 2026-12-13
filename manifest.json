@@ -1,0 +1,13 @@
+{
+  "background_color": "#252aa0",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "My Ai Brain",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "My Ai Brain",
+  "start_url": "/",
+  "theme_color": "#88bbdb",
+  "description": "My AI Brain - Your Personal AI Assistant, developed by Ravish.",
+  "id": "my-ai-brain"
+}
