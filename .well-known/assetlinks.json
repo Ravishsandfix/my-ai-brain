@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ravishsandfix.twa",
+      "sha256_cert_fingerprints": [
+        "95:68:36:4A:1D:3F:E8:23:72:F9:1A:8C:10:90:8C:FC:85:3E:77:C5:E7:D8:B4:B3:CE:35:01:F1:49:73:B1:4C"
+      ]
+    }
+  }
+]
